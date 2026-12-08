@@ -1,6 +1,6 @@
 # GenAIReqValidator: data and results
 
-Data and result files for the article "A formal decision model for requirements compliance validation with Graph RAG-based LLMs: an industrial case study". They allow every number, table and figure of the article to be recomputed. The files were taken from the validation tool's repository, commit 3e5a12c on 10 May 2026.
+Data and result files for the article "A formal decision model for requirements compliance validation with Graph RAG-based LLMs: an industrial case study". They allow the results of the article to be recomputed: Tables 5, 7 and 8 and the values reported in Sections 4.2 and 5.1 to 5.5 that depend on the requirements, the expert scores and the result files. The files were taken from the validation tool's repository, commit 3e5a12c on 10 May 2026.
 
 ## Contents
 
@@ -42,7 +42,7 @@ Notes:
 | combined_optimal, combined_optimal_few_shot, combined_optimal_zero_shot | C1 with tree-of-thoughts, few-shot, zero-shot prompting |
 | depth3_chunk700_topk6_zero_shot | C2 |
 
-The decision rules of the prompts and the analysis scripts are provided with the supplementary material of the article (S1 and S6). The source code of the validation tool is available from the authors on reasonable request.
+The source code of the validation tool, including the prompts with the decision rules, is available from the authors on reasonable request.
 
 ## Licence
 [authors: add terms of use for the data]
