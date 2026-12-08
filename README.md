@@ -18,7 +18,11 @@ Each result file contains:
 - `Setup Time (s)`, `Evaluation Time (s)`, `graph_metrics`, `gold_standard`;
 - `results`: one record per requirement, criterion and run (31 x 3 x 2 = 186), with the compliance assessment (`Assessment`), the LLM output with its reasons (`Evaluation`), the retrieved context (`Context`), the RAG metrics (`Faithfulness`, `Context Relevance`, `Answer Relevance`, `Retrieval Quality`, `Similarity Score`) and the evaluation time per requirement.
 
-Notes: the field "Node Degree" stores E/V, half of the node degree 2E/V of Eq. (17) in the article. Where a configuration reused an existing graph, the stored setup time is close to zero, and the article reports setup times only for configurations that built their own graph.
+Notes:
+- The field `Node Degree` stores E/V for a graph with V nodes and E edges. The article reports the node degree as the mean number of edges incident to a node, 2E/V (Section 3.3), which is twice the stored value.
+- Where a configuration reused an existing graph, the stored setup time is close to zero. The article reports setup times only for configurations that built their own graph.
+- The context of a record is stored as a list of segments. The article measures its length in characters after joining the segments with a blank line.
+
 
 ## Result files and configurations of the article
 
